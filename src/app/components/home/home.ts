@@ -1,10 +1,9 @@
 import { Component } from '@angular/core';
 import { Features } from '../features/features';
-import { About } from "../about/about";
 
 @Component({
   selector: 'app-home',
-  imports: [About],
+  imports: [],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })

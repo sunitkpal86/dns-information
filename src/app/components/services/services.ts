@@ -1,9 +1,8 @@
 import { Component } from '@angular/core';
-import { Features } from '../features/features';
 
 @Component({
   selector: 'app-services',
-  imports: [Features],
+  imports: [],
   templateUrl: './services.html',
   styleUrl: './services.css',
 })
